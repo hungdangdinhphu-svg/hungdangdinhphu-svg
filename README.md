@@ -39,7 +39,7 @@ Cần phân biệt: đây là thẩm mỹ, không phải định lý. Model theo
 
 5. Tầng cảm xúc – cơ thể: nhất quán, không tê liệt
 
-Cơ thể và cảm xúc thoải mái, thỏa mãn, vui vẻ khi thực hiện lựa chọn. Đây không phải tê liệt. Tê liệt là không cảm thấy gì. Ở đây là không còn xung đột giữa ham muốn và lựa chọn. Không có gì bị đè nén, không có gì bị phủ nhận. “Không còn flag” không phải vì não hỏng, mà vì bước chọn đã được tích hợp xong; không còn bước nào gây do dự.
+Cơ thể và cảm xúc thoải mái, thỏa mãn, vui vẻ khi thực hiện lựa chọn. Đây không phải tê liệt. Tê liệt là không cảm thấy gì. Ở đây là không còn xung đột giữa ham muốn và lựa chọn. Không có gì bị đè nén, không có gì bị phủ nhận. “Không còn flag” không phải vì não hỏng, mà vì bước chọn đã được tích hợp xong; không còn bước nào gây do dự. Ego-syntonic.
 
 6. Tầng pháp lý – đạo đức: được phép, không phải được biện minh
 
