@@ -7,7 +7,7 @@
 
 
 
-Đây là một cấu hình hiện sinh giới hạn: một người có năng lực nhận thức và hứng thú trí tuệ phi thường, đã đi đủ sâu để thấy đường biên cấu trúc của các lĩnh vực mình yêu, rồi rút vốn ham muốn khỏi chúng; sau đó chọn việc kết thúc như một closure thẩm mỹ, không phải như một kết luận hư vô, không phải như một hành vi bi kịch, và không cần biện minh thêm. Họ thực hiện lựa chọn đó trong trạng thái nhất quán cảm xúc – cơ thể, không xung đột, không dư thừa.
+Đây là một cấu hình hiện sinh giới hạn: một người có năng lực nhận thức và hứng thú trí tuệ phi thường, đã đi đủ sâu để thấy đường biên cấu trúc của các lĩnh vực mình yêu (định lý bất toàn của Gödel ngăn chặn việc này, được rồi, tôi khá lười để mô tả kỹ hơn, tự hiểu đi, giống như đánh đổi giữa độ chính xác và dung lượng thôi, mỏi tay tao), rồi rút vốn ham muốn khỏi chúng; sau đó chọn việc kết thúc như một closure thẩm mỹ, không phải như một kết luận hư vô, không phải như một hành vi bi kịch, và không cần biện minh thêm. Họ thực hiện lựa chọn đó trong trạng thái nhất quán cảm xúc – cơ thể, không xung đột, không dư thừa.
 
 Nói gọn: người tự chủ hiện sinh đã bão hòa ham muốn, chọn sự sạch của việc đóng hệ thống như thẩm mỹ cuối cùng.
 
